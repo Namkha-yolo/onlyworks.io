@@ -1,0 +1,9 @@
+export const ROBOTS_TXT = `
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://onlyworks.app/sitemap.xml
+`;

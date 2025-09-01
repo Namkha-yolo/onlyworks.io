@@ -1,0 +1,25 @@
+export const MANIFEST_JSON = {
+    name: 'OnlyWorks',
+    short_name: 'OnlyWorks',
+    description: 'AI-powered productivity tracker with smart screenshot monitoring',
+    theme_color: '#667eea',
+    background_color: '#ffffff',
+    display: 'standalone',
+    orientation: 'portrait',
+    scope: '/',
+    start_url: '/',
+    icons: [
+      {
+        src: '/favicon-192x192.png',
+        sizes: '192x192',
+        type: 'image/png',
+      },
+      {
+        src: '/favicon-512x512.png',
+        sizes: '512x512',
+        type: 'image/png',
+      },
+    ],
+    splash_pages: null,
+    categories: ['productivity', 'business'],
+  };
